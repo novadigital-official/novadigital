@@ -26,14 +26,18 @@ export default function AuditWizard() {
       return;
     }
 
-    setAnalyzed(true);
-
     const message = `Merhaba Nova Digital,\nİşletmem için 60 Saniyelik Ücretsiz Analiz Raporu talep ediyorum:\n- Sektör: ${sector}\n- Web Sitesi: ${hasWebsite === "var" ? siteUrl || "Var (Belirtilmedi)" : "Yok (Yeni Kurulacak)"}\n- Hedef: ${goal}\n- Telefon: ${phone}`;
     const encoded = encodeURIComponent(message);
 
-    setTimeout(() => {
-      window.open(`https://wa.me/905070871789?text=${encoded}`, "_blank");
-    }, 800);
+    const w = window as Window & { gtag?: (...args: unknown[]) => void };
+    w.gtag?.("event", "generate_lead", {
+      conversion_type: "whatsapp_audit_wizard",
+      lead_category: "Nova Digital Analiz",
+      sector,
+    });
+
+    window.open(`https://wa.me/905070871789?text=${encoded}`, "_blank");
+    setAnalyzed(true);
   };
 
   return (

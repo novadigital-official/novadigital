@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Preloader from "./components/Preloader";
 import AmbientAurora from "./components/AmbientAurora";
 import ScrollProgressBar from "./components/ScrollProgressBar";
 import Navbar from "./components/Navbar";
@@ -31,10 +30,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen relative overflow-x-hidden w-full max-w-full">
-      {/* 🚀 1. Açılış Logosu (Preloader) */}
-      <Preloader />
-
-      {/* 📏 2. Ekran Tepesinde İnce İlerleme Çizgisi */}
+      {/* 📏 Ekran Tepesinde İnce İlerleme Çizgisi */}
       <ScrollProgressBar />
 
       {/* 🌌 3. Yaşayan Arka Plan: Kayan Canlı Aurora Dalgaları + İlk 4 Saniye Sahne Işığı */}
