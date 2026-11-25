@@ -60,6 +60,17 @@ export default function Contact({ onOpenLegal }: ContactProps) {
 
     const msg = `Merhaba Nova Digital,\nİsim: ${data.name}\nTelefon: ${data.phone}\nİlgilenilen Hizmet: ${data.service}\nNot: ${data.notes || "Belirtilmedi"}`;
     const encoded = encodeURIComponent(msg);
+    fetch("/api/lead", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        source: "İletişim Formu",
+        name: data.name,
+        phone: data.phone,
+        service: data.service,
+        notes: data.notes || "",
+      }),
+    }).catch(() => {});
     window.open(`https://wa.me/905070871789?text=${encoded}`, "_blank");
     setSubmitted(true);
   };

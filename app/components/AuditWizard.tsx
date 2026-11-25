@@ -36,6 +36,18 @@ export default function AuditWizard() {
       sector,
     });
 
+    fetch("/api/lead", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        source: "60 Sn Ücretsiz Dijital Denetim Sihirbazı",
+        phone,
+        sector,
+        website: hasWebsite === "var" ? siteUrl || "Var (Belirtilmedi)" : "Yok (Yeni Kurulacak)",
+        goal,
+      }),
+    }).catch(() => {});
+
     window.open(`https://wa.me/905070871789?text=${encoded}`, "_blank");
     setAnalyzed(true);
   };
