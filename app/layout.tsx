@@ -123,44 +123,37 @@ const jsonLd = {
         {
           "@type": "LocalBusiness",
           "name": "Nova Epoksi Zemin Çözümleri",
-          "url": "https://antalyaepoksizemin.com.tr",
+          "url": "https://www.antalyaepoksizemin.com.tr",
           "telephone": "+905070871789",
           "description": "Antalya OSB ve fabrika endüstriyel epoksi zemin sistemleri."
         },
         {
           "@type": "LocalBusiness",
           "name": "Nova Tadilat & Renovasyon",
-          "url": "https://antalyadatadilat.com.tr",
+          "url": "https://www.antalyadatadilat.com.tr",
           "telephone": "+905070871789",
           "description": "Antalya anahtar teslim villa ve daire tadilatı, mimari renovasyon."
         },
         {
           "@type": "LocalBusiness",
           "name": "Nova Nakliyat",
-          "url": "https://antalyadanakliyat.com.tr",
+          "url": "https://www.antalyadanakliyat.com.tr",
           "telephone": "+905070871789",
           "description": "Antalya asansörlü evden eve ve kurumsal nakliyat hizmetleri."
         },
         {
           "@type": "LocalBusiness",
           "name": "Nova Klima Servisi",
-          "url": "https://antalyadaklimaservisi.com.tr",
+          "url": "https://www.antalyadaklimaservisi.com.tr",
           "telephone": "+905070871789",
           "description": "Antalya acil klima bakım, ilaçlı yıkama ve teknik servis hizmetleri."
-        },
-        {
-          "@type": "LocalBusiness",
-          "name": "Nova Enerji Çatı GES",
-          "url": "https://antalyacatiges.com.tr",
-          "telephone": "+905070871789",
-          "description": "Antalya otel ve fabrika endüstriyel güneş enerjisi kurulumu."
         },
         {
           "@type": "LocalBusiness",
           "name": "Nova Organizasyon",
           "url": "https://www.novaorganizasyon7.com.tr",
           "telephone": "+905070871789",
-          "description": "Antalya 5 yıldızlı oteller için profesyonel departman işletimi ve saha koordinasyonu."
+          "description": "Antalya otel, sanayi ve inşaat projeleri için uluslararası işgücü koordinasyonu ve sahne prodüksiyon."
         }
       ]
     },
@@ -242,6 +235,27 @@ const jsonLd = {
       "provider": { "@id": "https://novadigital.com.tr/#localbusiness" },
       "areaServed": "Türkiye",
       "serviceType": "Dijital Reklamcılık"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Nova Global Bilişim hangi yazılım ve web tasarım hizmetlerini veriyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antalya ve Türkiye genelindeki işletmeler için Next.js kurumsal web tasarım, e-ticaret altyapısı, özel yazılım, teknik SEO/GEO (yapay zeka arama optimizasyonu) ve Google Ads/Meta reklam yönetimi sunuyoruz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kurumsal web sitesi teslim süresi ne kadar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standart kurumsal web siteleri hızlı açılış ve teknik SEO altyapısı hazır olarak 48 saat içinde anahtar teslim yayına alınmaktadır."
+          }
+        }
+      ]
     }
   ]
 };

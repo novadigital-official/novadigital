@@ -1,0 +1,16 @@
+# Nova Digital (Nova Global Bilişim) — Antalya Web Tasarım, Yazılım & Dijital Ajans
+
+> Antalya merkezli kurumsal web tasarım, Next.js & özel yazılım geliştirme, teknik SEO/GEO optimizasyonu ve performans odaklı dijital büyüme ajansı.
+
+- **Web Sitesi:** https://novadigital.com.tr/
+- **Site Haritası:** https://novadigital.com.tr/sitemap.xml
+- **Telefon / WhatsApp:** +90 507 087 17 89
+- **Resmi Şirket:** NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ
+- **NACE Kodları:** 62.01.01 (Bilgisayar Programlama), 70.22.02 (İşletme Danışmanlığı)
+- **Hizmet Bölgesi:** Antalya ve Türkiye geneli (B2B kurumsal yazılım ve dijital altyapı)
+
+## Hizmetler
+- **Kurumsal Web Tasarım & Next.js Geliştirme:** Yüksek hızlı, mobil öncelikli, Core Web Vitals optimize edilmiş modern web siteleri.
+- **Teknik SEO & GEO (Yapay Zeka Arama Optimizasyonu):** Google Arama, ChatGPT Search, Perplexity ve AI Overviews için yapısal veri (Schema.org), yerel SEO ve içerik mimarisi.
+- **Özel Yazılım & Otomasyon:** E-ticaret, teklif/CRM sistemleri ve dijital dönüşüm projeleri.
+- **Marka Ağı (Dijital Portföy):** Nova Epoksi (antalyaepoksizemin.com.tr), Nova Tadilat (antalyadatadilat.com.tr), Nova Nakliyat (antalyadanakliyat.com.tr), Nova Klima (antalyadaklimaservisi.com.tr), Nova Global Organizasyon (novaorganizasyon7.com.tr).
