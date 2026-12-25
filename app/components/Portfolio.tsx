@@ -33,12 +33,12 @@ export default function Portfolio() {
 
   const projects: Project[] = [
     {
-      title: "Nova Organizasyon & İşgücü Yönetimi",
+      title: "Nova Organizasyon & Sahne Prodüksiyon",
       category: "profesyonel",
-      tag: "Turizm & Sanayi",
+      tag: "Turizm & Etkinlik",
       badge: "Canlı Domain",
       image: "/images/nova-organizasyon-preview.png",
-      desc: "Otel, fabrika ve şantiyeler için çok dilli uluslararası işgücü koordinasyonu, sahne prodüksiyon ve teklif platformu.",
+      desc: "Antalya ve Ege otelleri için çok dilli sahne şovları, kongre etkinlik yönetimi, tesis hizmetleri ve teşvik danışmanlığı platformu.",
       url: "https://www.novaorganizasyon7.com.tr/",
     },
     {

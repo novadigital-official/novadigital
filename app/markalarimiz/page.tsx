@@ -180,34 +180,34 @@ const BRANDS = [
     name: "NOVA KLİMA",
     tagline: "Acil Klima Servisi, İlaçlı Yıkama & Montaj",
     description:
-      "Antalya sıcaklarında 30 dakikada adrese ulaşım garantisiyle ilaçlı hijyenik klima yıkama bakımı, R32/R410 gaz dolumu, montaj ve 1 yıl garantili teknik servis sunar.",
-    href: "https://antalyadaklimaservisi.com.tr",
+      "Antalya genelinde merkez ilçelere aynı gün hızlı ekip yönlendirmesiyle ilaçlı hijyenik klima yıkama bakımı, R32/R410 gaz dolumu, montaj ve 1 yıl işçilik garantili bağımsız özel teknik servis sunar.",
+    href: "https://www.antalyadaklimaservisi.com.tr",
     external: true,
     color: "from-sky-500/20 to-blue-500/10 border-sky-500/30",
     badgeColor: "bg-sky-500/10 text-sky-400 border-sky-500/20",
     features: [
       "Özel Basınçlı İlaçlı İç-Dış Ünite Yıkama",
-      "Orijinal R32 & R410 Gaz Dolum Garantisi",
-      "30 Dakikada Hızlı Adrese Müdahale",
-      "1 Yıl Yazılı Kurumsal Servis Garantisi"
+      "Orijinal R32 & R410 Vakumlu Gaz Dolumu",
+      "Aynı Gün Hızlı Servis Yönlendirmesi",
+      "1 Yıl Yazılı İşçilik Garantisi (Bağımsız Özel Servis)"
     ]
   },
   {
     id: "organizasyon",
-    badge: "Turizm & Tesis Yönetimi",
+    badge: "Turizm & Etkinlik",
     name: "NOVA ORGANİZASYON",
-    tagline: "Otel Departman İşletimi & Saha Operasyonu",
+    tagline: "Otel Sahne Prodüksiyon & Kurumsal Etkinlik",
     description:
-      "Antalya'daki 5 yıldızlı oteller, resort tesisler ve sanayi işletmeleri için profesyonel departman işletimi, saha koordinasyonu ve kurumsal danışmanlık sağlar.",
+      "Antalya ve Ege bölgesindeki 5 yıldızlı oteller ve kurumsal işletmeler için sahne şovları, kongre etkinlik yönetimi, tesis temizlik hizmetleri ve teşvik danışmanlığı sunar.",
     href: "https://www.novaorganizasyon7.com.tr",
     external: true,
     color: "from-rose-500/20 to-pink-500/10 border-rose-500/30",
     badgeColor: "bg-rose-500/10 text-rose-400 border-rose-500/20",
     features: [
-      "5 Yıldızlı Otel Departman İşletim Modeli",
-      "Saha Denetimi, Oryantasyon & Koordinasyon",
-      "Yabancı Personel İdari Süreç Danışmanlığı",
-      "Tesis Sezonluk ve Yıllık Operasyon Yönetimi"
+      "5 Yıldızlı Otel Sahne Şovları ve Canlı Müzik",
+      "Kongre, Fuar ve Kurumsal Gala Organizasyonu",
+      "SGK, KOSGEB ve Ticaret Bakanlığı Teşvik Danışmanlığı",
+      "Tanımlı Kapsamlı Otel ve Tesis Temizlik Hizmetleri"
     ]
   }
 ];

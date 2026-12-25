@@ -106,7 +106,7 @@ export default function Footer({ onOpenLegal }: FooterProps) {
 
         {/* Copyright */}
         <div className="mt-4 pt-3 border-t border-white/5 text-[10px] text-slate-600 text-center">
-          © 2026 Nova Digital. NOVA GLOBAL bünyesinde. NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ. Tüm hakları saklıdır.
+          © 2026 Nova Digital. NOVA GLOBAL bünyesinde. NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON VE DANIŞMANLIK LİMİTED ŞİRKETİ (MERSİS: 0632159982000001 | Antalya Kurumlar V.D. 632 159 9820). Tüm hakları saklıdır.
         </div>
       </div>
     </footer>

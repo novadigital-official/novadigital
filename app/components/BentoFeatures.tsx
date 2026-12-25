@@ -30,7 +30,7 @@ export default function BentoFeatures() {
             <div>
               <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-xs font-bold mb-4">
                 <Gauge className="w-4 h-4" />
-                <span>Google PageSpeed: 98/100 Puan</span>
+                <span>Yüksek Mobil Hız Odaklı Mimari</span>
               </div>
 
               <h3 className="text-lg sm:text-xl font-bold font-display text-white mb-2">
@@ -90,7 +90,7 @@ export default function BentoFeatures() {
                 Vercel Edge Cloud & SSL
               </h3>
               <p className="text-xs text-slate-400 leading-relaxed mb-4">
-                Otomatik SSL güvenlik sertifikası ve %99.99 kesintisiz yayın altyapısı ile siteniz asla çökmez.
+                Otomatik SSL güvenlik sertifikası ve Yüksek erişilebilirlikli bulut altyapısıyla kesintisiz yayın.
               </p>
             </div>
 

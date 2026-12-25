@@ -228,9 +228,9 @@ export default function Contact({ onOpenLegal }: ContactProps) {
                       {...register("service")}
                       className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-cyan-500"
                     >
-                      <option value="Başlangıç Paketi (1.999 TL)">Başlangıç Paketi (1.999 TL)</option>
-                      <option value="Büyüme Paketi (9.999 TL)">Büyüme Paketi (9.999 TL)</option>
-                      <option value="Satış & Otomasyon Paketi (19.999 TL)">Satış & Otomasyon Paketi (19.999 TL)</option>
+                      <option value="Başlangıç Paketi (1.999 TL + KDV)">Başlangıç Paketi (1.999 TL + KDV)</option>
+                      <option value="Büyüme Paketi (9.999 TL + KDV)">Büyüme Paketi (9.999 TL + KDV)</option>
+                      <option value="Satış & Otomasyon Paketi (19.999 TL + KDV)">Satış & Otomasyon Paketi (19.999 TL + KDV)</option>
                       <option value="Google & Meta Reklam Yönetimi">Google & Meta Reklam Yönetimi</option>
                       <option value="Özel Yazılım / Web Uygulaması">Özel Yazılım / Web Uygulaması</option>
                     </select>
@@ -248,24 +248,30 @@ export default function Contact({ onOpenLegal }: ContactProps) {
                     />
                   </div>
 
+                  <label className="flex items-start gap-2.5 text-[11px] text-slate-300 cursor-pointer pt-1">
+                    <input
+                      type="checkbox"
+                      required
+                      className="mt-0.5 accent-cyan-500"
+                    />
+                    <span>
+                      <button
+                        type="button"
+                        onClick={() => onOpenLegal?.("kvkk")}
+                        className="text-white underline underline-offset-2 hover:text-cyan-300 cursor-pointer"
+                      >
+                        6698 sayılı KVKK Aydınlatma Metni
+                      </button>
+                      {" "}kapsamında iletişim bilgilerimin yalnızca teklif ve proje görüşmesi için işlenmesini onaylıyorum.
+                    </span>
+                  </label>
+
                   <button
                     type="submit"
                     className="btn-shimmer w-full py-3.5 rounded-xl text-xs font-bold text-white shadow-xl shadow-cyan-500/20"
                   >
                     Ücretsiz Teklif Al
                   </button>
-
-                  <p className="text-[11px] text-slate-400 text-center">
-                    Formu ileterek{" "}
-                    <button
-                      type="button"
-                      onClick={() => onOpenLegal?.("kvkk")}
-                      className="text-slate-300 underline underline-offset-2 hover:text-white cursor-pointer"
-                    >
-                      KVKK Aydınlatma Metni
-                    </button>
-                    &apos;ni okuduğunuzu kabul etmiş olursunuz.
-                  </p>
                 </form>
               )}
             </div>

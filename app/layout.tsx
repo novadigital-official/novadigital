@@ -153,7 +153,7 @@ const jsonLd = {
           "name": "Nova Organizasyon",
           "url": "https://www.novaorganizasyon7.com.tr",
           "telephone": "+905070871789",
-          "description": "Antalya otel, sanayi ve inşaat projeleri için uluslararası işgücü koordinasyonu ve sahne prodüksiyon."
+          "description": "Antalya ve Ege otelleri için sahne prodüksiyonu, kurumsal etkinlik yönetimi, tesis hizmetleri ve teşvik danışmanlığı."
         }
       ]
     },
@@ -161,7 +161,7 @@ const jsonLd = {
       "@type": ["LocalBusiness", "ProfessionalService"],
       "@id": "https://novadigital.com.tr/#localbusiness",
       "name": "Nova Global Bilişim Yazılım & Danışmanlık",
-      "legalName": "NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ",
+      "legalName": "NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON VE DANIŞMANLIK LİMİTED ŞİRKETİ",
       "image": "https://novadigital.com.tr/images/logo-nova-digital.png",
       "url": "https://novadigital.com.tr/",
       "telephone": "+905070871789",
@@ -169,7 +169,7 @@ const jsonLd = {
       "priceRange": "₺₺",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Kültür Mah. 3856 Sokak",
+        "streetAddress": "Kültür Mah. 3856 Sk. 1. Yeşil Yayla Apt. No:2 İç Kapı No:1",
         "addressLocality": "Kepez",
         "addressRegion": "Antalya",
         "postalCode": "07090",

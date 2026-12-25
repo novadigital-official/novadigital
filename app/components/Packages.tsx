@@ -98,11 +98,11 @@ const packages: PackageDetail[] = [
         items: [
           "15 gün ücretsiz teknik destek",
           "Maksimum 2 tur revizyon hakkı",
-          "Tasarım onay garantisi",
+          "Revize süreci dahil tasarım onayı",
         ],
       },
     ],
-    waText: "Merhaba, Başlangıç Paketi (1.999 TL) hakkında bilgi almak istiyorum.",
+    waText: "Merhaba, Başlangıç Paketi (1.999 TL + KDV) hakkında bilgi almak istiyorum.",
   },
   {
     id: "buyume",
@@ -172,12 +172,12 @@ const packages: PackageDetail[] = [
         icon: Headphones,
         items: [
           "30 gün öncelikli teknik destek",
-          "Tasarım onay garantisi ve revizyon hakları",
+          "Revize süreci dahil tasarım onayı ve revizyon hakları",
           "Aylık hız ve arama performansı kontrolü",
         ],
       },
     ],
-    waText: "Merhaba, Büyüme Paketi (9.999 TL) hakkında bilgi almak istiyorum.",
+    waText: "Merhaba, Büyüme Paketi (9.999 TL + KDV) hakkında bilgi almak istiyorum.",
   },
   {
     id: "satis-otomasyon",
@@ -246,14 +246,14 @@ const packages: PackageDetail[] = [
         label: "Teknik Destek ve Garanti",
         icon: Headphones,
         items: [
-          "60 gün teknik destek + operasyonel garanti",
+          "60 gün teknik destek + sözleşmeli teknik destek",
           "Geliştirme süresince kapsamlı revizyon hakkı",
-          "Aynı gün içinde öncelikli teknik yanıt garantisi",
+          "Aynı iş günü içinde öncelikli teknik destek",
           "Aylık teknik ve güvenlik kontrol raporu",
         ],
       },
     ],
-    waText: "Merhaba, Satış & Otomasyon Paketi (19.999 TL) hakkında bilgi almak istiyorum.",
+    waText: "Merhaba, Satış & Otomasyon Paketi (19.999 TL + KDV) hakkında bilgi almak istiyorum.",
   },
 ];
 

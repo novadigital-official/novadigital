@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Antalya Mobil Uygulama Geliştirme | iOS & Android — Nova Global Bilişim",
   description:
-    "Antalya'daki işletmeler, oteller ve girişimler için özel iOS ve Android mobil uygulama geliştirme. React Native / Flutter ile yüksek performanslı, App Store ve Google Play onaylı çözümler.",
+    "Antalya'daki işletmeler, oteller ve girişimler için özel iOS ve Android mobil uygulama geliştirme. React Native / Flutter ile yüksek performanslı, App Store ve Google Play yayın standartlarına uygun geliştirme.",
   alternates: {
     canonical: "https://novadigital.com.tr/mobil-uygulama",
   },
@@ -81,7 +81,7 @@ export default function MobilUygulamaPage() {
             </h1>
             <p className="text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
               Antalya turizm, otelcilik, gayrimenkul ve servis sektörleri için özel mobil çözümler.
-              Kullanıcı dostu arayüz, anlık bildirimler, güvenli veri altyapısı ve mağaza onay garantisi.
+              Kullanıcı dostu arayüz, anlık bildirimler, güvenli veri altyapısı ve mağaza yayın rehberlerine uygun hazırlık.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
