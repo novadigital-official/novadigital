@@ -33,10 +33,8 @@ const jsonLd = {
       "email": "info@novadigital.com.tr",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Kültür Mah. 3856 Sokak No:2 D:1",
-        "addressLocality": "Kepez",
+        "addressLocality": "Antalya",
         "addressRegion": "Antalya",
-        "postalCode": "07090",
         "addressCountry": "TR"
       },
       "subOrganization": [
@@ -79,7 +77,7 @@ const jsonLd = {
           "@type": "LocalBusiness",
           "name": "NOVA ORGANİZASYON",
           "url": "https://www.novaorganizasyon7.com.tr",
-          "description": "5 yıldızlı oteller ve tesisler için profesyonel departman işletimi, saha koordinasyonu ve danışmanlık.",
+          "description": "Antalya ve Ege otelleri için restoran, kat hizmetleri, animasyon ve fabrika operasyonları; çalışma izni, ikamet ve öğrenci vizesi dosya danışmanlığı.",
           "telephone": "+905070871789"
         }
       ]
@@ -194,20 +192,25 @@ const BRANDS = [
   },
   {
     id: "organizasyon",
-    badge: "Turizm & Etkinlik",
+    badge: "Operasyon & Danışmanlık",
     name: "NOVA ORGANİZASYON",
-    tagline: "Otel Sahne Prodüksiyon & Kurumsal Etkinlik",
+    tagline: "Otel/Fabrika Operasyonu, İkamet, Öğrenci Vizesi & Çalışma İzni",
     description:
-      "Antalya ve Ege bölgesindeki 5 yıldızlı oteller ve kurumsal işletmeler için sahne şovları, kongre etkinlik yönetimi, tesis temizlik hizmetleri ve teşvik danışmanlığı sunar.",
+      "Antalya ve Ege otelleri ile fabrika tesisleri için restoran, kat hizmetleri, animasyon ve paketleme operasyonları; bireyler ve şirketler için Antalya ikamet izni, öğrenci vizesi ve 6735 çalışma izni dosya danışmanlığı sunar.",
     href: "https://www.novaorganizasyon7.com.tr",
     external: true,
     color: "from-rose-500/20 to-pink-500/10 border-rose-500/30",
     badgeColor: "bg-rose-500/10 text-rose-400 border-rose-500/20",
     features: [
-      "5 Yıldızlı Otel Sahne Şovları ve Canlı Müzik",
-      "Kongre, Fuar ve Kurumsal Gala Organizasyonu",
-      "SGK, KOSGEB ve Ticaret Bakanlığı Teşvik Danışmanlığı",
-      "Tanımlı Kapsamlı Otel ve Tesis Temizlik Hizmetleri"
+      "Antalya İkamet İzni (e-İkamet) Dosya Danışmanlığı",
+      "Yurt Dışı Öğrenci Vizesi Başvuru Rehberliği",
+      "6735 Çalışma İzni Dosya ve Kriter Kontrolü",
+      "Otel Restoran, Kat Hizmetleri, Animasyon & Fabrika Operasyonu"
+    ],
+    quickLinks: [
+      { label: "Antalya İkamet İzni", href: "https://www.novaorganizasyon7.com.tr/antalya-ikamet-izni-danismanligi" },
+      { label: "Öğrenci Vizesi", href: "https://www.novaorganizasyon7.com.tr/ogrenci-vizesi-danismanligi" },
+      { label: "Çalışma İzni", href: "https://www.novaorganizasyon7.com.tr/calisma-izni-dosya-danismanligi" }
     ]
   }
 ];
@@ -282,6 +285,22 @@ export default function MarkalarimizPage() {
               </div>
 
               <div>
+                {"quickLinks" in b && b.quickLinks && (
+                  <div className="flex flex-wrap gap-2 mb-5">
+                    {b.quickLinks.map((ql) => (
+                      <a
+                        key={ql.href}
+                        href={ql.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 text-rose-200 border border-rose-400/25 transition-colors"
+                      >
+                        {ql.label} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
+
                 {b.external ? (
                   <a
                     href={b.href}
