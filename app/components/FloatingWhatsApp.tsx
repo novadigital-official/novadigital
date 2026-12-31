@@ -10,7 +10,7 @@ export default function FloatingWhatsApp() {
     <div className="fixed bottom-[10%] right-6 sm:right-8 z-50 flex flex-col items-center gap-4 pointer-events-auto">
       {/* Call Button */}
       <a
-        href="tel:05070871789"
+        href="tel:+905070871789"
         aria-label="Hemen Telefonla Ara"
         title="Hemen Ara: 0507 087 17 89"
         onClick={() => trackTel({ site: "nova-digital", source: "floating-bar" })}

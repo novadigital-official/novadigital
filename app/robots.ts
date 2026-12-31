@@ -1,49 +1,17 @@
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
+  const disallow = ["/api/"];
   return {
     rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        disallow: ["/api/"],
-      },
-      // OAI-SearchBot: ChatGPT Search'te içerik indeksleme ve alıntı için kritik (OpenAI resmi dok.)
-      {
-        userAgent: "OAI-SearchBot",
-        allow: "/",
-      },
-      // GPTBot: OpenAI genel web tarayıcısı
-      {
-        userAgent: "GPTBot",
-        allow: "/",
-      },
-      // ChatGPT-User: ChatGPT browsing modu
-      {
-        userAgent: "ChatGPT-User",
-        allow: "/",
-      },
-      // PerplexityBot: Perplexity AI arama
-      {
-        userAgent: "PerplexityBot",
-        allow: "/",
-      },
-      // ClaudeBot: Anthropic Claude arama tarayıcısı
-      {
-        userAgent: "ClaudeBot",
-        allow: "/",
-      },
-      // anthropic-ai: Anthropic genel tarayıcısı
-      {
-        userAgent: "anthropic-ai",
-        allow: "/",
-      },
-      // Google-Extended: Gemini model eğitimi / grounding kontrolü
-      // NOT: Google Search sıralamasını ETKİLEMEZ — sadece Gemini eğitimi için
-      {
-        userAgent: "Google-Extended",
-        allow: "/",
-      },
+      { userAgent: "*", allow: "/", disallow },
+      { userAgent: "OAI-SearchBot", allow: "/", disallow },
+      { userAgent: "GPTBot", allow: "/", disallow },
+      { userAgent: "ChatGPT-User", allow: "/", disallow },
+      { userAgent: "PerplexityBot", allow: "/", disallow },
+      { userAgent: "ClaudeBot", allow: "/", disallow },
+      { userAgent: "anthropic-ai", allow: "/", disallow },
+      { userAgent: "Google-Extended", allow: "/", disallow },
     ],
     sitemap: "https://novadigital.com.tr/sitemap.xml",
   };

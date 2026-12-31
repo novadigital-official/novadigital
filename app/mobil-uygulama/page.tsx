@@ -93,7 +93,7 @@ export default function MobilUygulamaPage() {
                 Projenizi Danışın
               </a>
               <a
-                href="tel:05070871789"
+                href="tel:+905070871789"
                 className="inline-flex items-center gap-2 border border-white/20 hover:border-white/40 text-slate-300 font-semibold px-6 py-3 rounded-xl transition-all"
               >
                 0507 087 17 89
@@ -135,7 +135,7 @@ export default function MobilUygulamaPage() {
               WhatsApp ile İletişim
             </a>
             <a
-              href="tel:05070871789"
+              href="tel:+905070871789"
               className="border border-white/20 hover:border-white/40 text-slate-300 font-semibold px-8 py-3 rounded-xl transition-all"
             >
               0507 087 17 89

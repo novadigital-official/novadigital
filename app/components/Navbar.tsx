@@ -71,7 +71,7 @@ export default function Navbar() {
           {/* Right CTA */}
           <div className="hidden sm:flex items-center gap-2.5 shrink-0">
             <a
-              href="tel:05070871789"
+              href="tel:+905070871789"
               className="px-3.5 py-2 rounded-xl text-xs font-mono font-semibold text-slate-200 hover:text-white bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 transition-colors inline-flex items-center gap-1.5"
             >
               <Phone className="w-3.5 h-3.5 text-sky-400" />
@@ -115,7 +115,7 @@ export default function Navbar() {
               ))}
               <div className="pt-3 mt-1 border-t border-white/10 grid grid-cols-2 gap-2">
                 <a
-                  href="tel:05070871789"
+                  href="tel:+905070871789"
                   onClick={() => setMobileMenuOpen(false)}
                   className="py-3 rounded-xl text-xs font-mono font-bold text-white bg-white/[0.07] border border-white/10 flex items-center justify-center gap-1.5"
                 >

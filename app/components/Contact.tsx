@@ -117,7 +117,7 @@ export default function Contact({ onOpenLegal }: ContactProps) {
             </a>
 
             <a
-              href="tel:05070871789"
+              href="tel:+905070871789"
               className="p-4 sm:p-5 rounded-2xl flex items-center gap-4 border border-cyan-500/30 bg-cyan-950/20 hover:border-cyan-500/50 hover:bg-cyan-950/30 transition-all duration-300 shadow-lg shadow-cyan-950/30"
             >
               <div className="p-3 rounded-xl bg-cyan-500/15 text-cyan-400 shrink-0">

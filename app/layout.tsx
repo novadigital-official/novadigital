@@ -20,9 +20,9 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nova Global Bilişim | Antalya Web Tasarım, Yazılım & Dijital Ajans",
+  title: "Nova Global Bilişim | Antalya Web Tasarım ve Dijital Ajans",
   description:
-    "Nova Global Bilişim — 2 günde teslim dönüşüm odaklı kurumsal web siteleri, e-ticaret sistemleri, B2B yazılım çözümleri ve reklam yönetimi ajansı. Antalya ve Türkiye geneli.",
+    "Antalya ve Türkiye genelinde dönüşüm odaklı kurumsal web siteleri, e-ticaret sistemleri, özel yazılım ve Google/Meta reklam yönetimi. Ücretsiz görüşme.",
   keywords: [
     "antalya web tasarım",
     "antalya otel web sitesi yaptırma",
