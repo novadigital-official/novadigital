@@ -23,19 +23,6 @@ export const metadata: Metadata = {
   title: "Nova Global Bilişim | Antalya Web Tasarım ve Dijital Ajans",
   description:
     "Antalya ve Türkiye genelinde dönüşüm odaklı kurumsal web siteleri, e-ticaret sistemleri, özel yazılım ve Google/Meta reklam yönetimi. Ücretsiz görüşme.",
-  keywords: [
-    "antalya web tasarım",
-    "antalya otel web sitesi yaptırma",
-    "antalya butik pansiyon rezervasyon sistemi",
-    "antalya klinik web sitesi",
-    "antalya dijital ajans",
-    "kurumsal web sitesi 2 günde teslim",
-    "e-ticaret paketleri antalya",
-    "google ads yönetimi antalya",
-    "meta ads reklam yönetimi",
-    "antalya işletme web sitesi fiyatı",
-    "nova global bilişim",
-  ],
   authors: [{ name: "Nova Global Bilişim" }],
   creator: "NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ",
   publisher: "NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ",
@@ -104,7 +91,8 @@ const jsonLd = {
       },
       "sameAs": [
         "https://instagram.com/novadigitalllll",
-        "https://threads.net/@novadigitalllll"
+        "https://threads.net/@novadigitalllll",
+        "https://novadigital.com.tr/markalarimiz"
       ],
       "knowsAbout": [
         "Web Tasarım",
@@ -188,7 +176,8 @@ const jsonLd = {
       },
       "sameAs": [
         "https://instagram.com/novadigitalllll",
-        "https://threads.net/@novadigitalllll"
+        "https://threads.net/@novadigitalllll",
+        "https://novadigital.com.tr/markalarimiz"
       ],
       "areaServed": [
         { "@type": "City", "name": "Antalya" },
@@ -202,7 +191,8 @@ const jsonLd = {
       "url": "https://novadigital.com.tr/",
       "name": "Nova Global Bilişim",
       "publisher": { "@id": "https://novadigital.com.tr/#organization" },
-      "inLanguage": "tr-TR"
+      "inLanguage": "tr-TR",
+      "dateModified": "2027-01-02"
     },
     {
       "@type": "Service",
