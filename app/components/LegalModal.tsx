@@ -83,7 +83,7 @@ export default function LegalModal({
               </h4>
               <p>
                 <strong>Veri Sorumlusu:</strong> NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ (Antalya / Türkiye) —{" "}
-                <span className="text-blue-400">info@novadigital.com.tr</span>
+                <span className="text-blue-400">iknovaofis@gmail.com</span>
               </p>
               <p>
                 NOVA GLOBAL BİLİŞİM olarak 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, veri sorumlusu sıfatıyla, ziyaretçilerimizin ve müşterilerimizin kişisel verilerini yasal mevzuata tam uyumlu olarak işlemekteyiz.
@@ -101,7 +101,7 @@ export default function LegalModal({
               <div className="space-y-2">
                 <h5 className="font-bold text-white">3. Verilerin Aktarılması & Haklarınız</h5>
                 <p>
-                  Kişisel verileriniz asla 3. şahıslara satılmaz veya pazarlama amaçlı devredilmez. KVKK m. 11 kapsamındaki haklarınızı kullanmak için info@novadigital.com.tr adresine başvurabilirsiniz.
+                  Kişisel verileriniz asla 3. şahıslara satılmaz veya pazarlama amaçlı devredilmez. KVKK m. 11 kapsamındaki haklarınızı kullanmak için iknovaofis@gmail.com adresine başvurabilirsiniz.
                 </p>
               </div>
             </>

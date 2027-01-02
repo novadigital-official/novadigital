@@ -30,7 +30,7 @@ const jsonLd = {
       "url": "https://novadigital.com.tr",
       "logo": "https://novadigital.com.tr/images/logo-nova-digital.png",
       "telephone": "+905070871789",
-      "email": "info@novadigital.com.tr",
+      "email": "iknovaofis@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Antalya",
@@ -337,7 +337,7 @@ export default function MarkalarimizPage() {
             <div className="pt-3 flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-slate-500 font-mono">
               <span>📍 Kepez / Antalya</span>
               <span>📞 0507 087 17 89</span>
-              <span>✉️ info@novadigital.com.tr</span>
+              <span>✉️ iknovaofis@gmail.com</span>
             </div>
           </div>
         </section>

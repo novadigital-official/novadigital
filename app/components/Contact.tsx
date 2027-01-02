@@ -135,7 +135,7 @@ export default function Contact({ onOpenLegal }: ContactProps) {
             <div className="p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300 space-y-3">
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-cyan-400 shrink-0" />
-                <span className="truncate">info@novadigital.com.tr</span>
+                <span className="truncate">iknovaofis@gmail.com</span>
               </div>
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />

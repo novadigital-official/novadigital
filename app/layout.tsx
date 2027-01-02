@@ -80,7 +80,7 @@ const jsonLd = {
       "url": "https://novadigital.com.tr",
       "logo": "https://novadigital.com.tr/images/logo-nova-digital.png",
       "telephone": "+905070871789",
-      "email": "info@novadigital.com.tr",
+      "email": "iknovaofis@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Kültür Mah. 3856 Sokak",
@@ -153,7 +153,7 @@ const jsonLd = {
       "image": "https://novadigital.com.tr/images/logo-nova-digital.png",
       "url": "https://novadigital.com.tr/",
       "telephone": "+905070871789",
-      "email": "info@novadigital.com.tr",
+      "email": "iknovaofis@gmail.com",
       "priceRange": "₺₺",
       "address": {
         "@type": "PostalAddress",
